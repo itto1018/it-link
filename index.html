@@ -1,2 +1,51 @@
 <!DOCTYPE html>
-<html lang="ja"><head><meta charset="UTF-8"><title>It — Links</title></head><body><p>It — Links (preparing)</p></body></html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>It — Links</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Hiragino Sans",sans-serif;background:#fafafa;color:#111}
+  @media (prefers-color-scheme: dark){body{background:#111;color:#fafafa}}
+  main{max-width:420px;margin:0 auto;padding:36px 18px 48px}
+  .profile{text-align:center;margin-bottom:28px}
+  /* プロフィール画像: assets/profile.jpg を置くと自動で表示されます。
+     画像がない場合はグラデーション＋「It」のフォールバックが表示されます。 */
+  .avatar{position:relative;width:88px;height:88px;margin:0 auto 14px;border-radius:50%;overflow:hidden;
+    background:linear-gradient(135deg,#f59e0b,#ec4899,#3ea8ff);
+    display:flex;align-items:center;justify-content:center;color:#fff;font-size:32px;font-weight:800}
+  .avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+  h1{font-size:24px;margin:0}
+  .links{display:flex;flex-direction:column;gap:12px}
+  a.card{display:block;text-decoration:none;color:#fff;padding:16px 18px;border-radius:14px;font-weight:700}
+  a.card small{display:block;font-weight:400;opacity:.85;font-size:12px;margin-top:2px}
+  a.card .arrow{float:right;opacity:.8}
+  .github{background:#171515}
+  .youtrust{background:linear-gradient(135deg,#ff7a59,#ff3d68)}
+  .hakoreki{background:linear-gradient(135deg,#7c3aed,#db2777)}
+  .zenn{background:#3ea8ff}
+  .slides{background:linear-gradient(135deg,#059669,#0ea5e9)}
+  footer{text-align:center;font-size:12px;opacity:.6;margin-top:32px}
+</style>
+</head>
+<body>
+<main>
+  <div class="profile">
+    <div class="avatar">
+      <img src="assets/profile.webp" alt="It" onerror="this.remove()">
+      <span>It</span>
+    </div>
+    <h1>It</h1>
+  </div>
+  <nav class="links">
+    <a class="card github" href="https://github.com/itto1018">GitHub <span class="arrow">→</span><small>github.com/itto1018</small></a>
+    <a class="card youtrust" href="https://youtrust.jp/users/itto1018">YOUTRUST <span class="arrow">→</span><small>youtrust.jp/users/itto1018</small></a>
+    <a class="card hakoreki" href="https://www.hakoreki.jp/">ハコれき <span class="arrow">→</span><small>hakoreki.jp</small></a>
+    <a class="card zenn" href="https://zenn.dev/itto1018">Zenn <span class="arrow">→</span><small>zenn.dev/itto1018</small></a>
+    <a class="card slides" href="slides/">Slides <span class="arrow">→</span><small>発表スライドとカンペメモ</small></a>
+  </nav>
+  <footer>© It</footer>
+</main>
+</body>
+</html>
