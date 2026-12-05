@@ -80,5 +80,11 @@ Orca で実装を進めるときは **1 タスク = 1 ワークツリー = 1 ブ
 
 ## 8. 機械的に強制しているガードレール
 
-ルールのうち機械で止められるものは `.claude/settings.json`（permissions / hooks）に定義している。これは Claude Code だけに効く。
-他のツールはこのファイルの文面で守る。ツールに依らず強制するには GitHub の `main` ブランチ保護（直接 push 禁止・PR 必須）を設定する。
+ルールのうち機械で止められるものは、リポジトリ内の次の設定で強制する。禁止事項を変えるときは両方をそろえる。
+
+| ツール | 定義場所 |
+| --- | --- |
+| Claude Code | `.claude/settings.json`、`.claude/hooks/guard-git.sh` |
+| Antigravity | `.agents/hooks.json`、`.agents/hooks/guard-antigravity.py` |
+
+これら以外のツールはこのファイルの文面で守る。フックはスクリプトの失敗やタイムアウトで素通しになることがあるため、ルールを守る責任は AI 側にある。ツールに依らず強制するには GitHub の `main` ブランチ保護（直接 push 禁止・PR 必須）を設定する。
