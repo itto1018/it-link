@@ -1,0 +1,5 @@
+.DS_Store
+
+# Claude Code: 個人用設定・内部ファイルは管理しない（settings.json と hooks は管理する）
+.claude/settings.local.json
+.claude/.cc-writes/
