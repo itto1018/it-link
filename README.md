@@ -1,7 +1,7 @@
 # It — Links (itto1018/it-link)
 
 lit.link 風のリンクページ1枚＋スライド投稿ページをスクラッチで作る静的サイト。
-ホスティングは [GitHub Pages](https://itto1018.github.io/it-link/)。`production` ブランチへのマージで CI/CD 反映する想定（ワークフローは main への push でも動く）。
+ホスティングは [GitHub Pages](https://itto1018.github.io/it-link/)。`main` ブランチへの push / マージでそのまま反映される（2026-12-05、productionブランチ運用は廃止してmainデプロイに切り替え）。
 
 ## 構成
 
