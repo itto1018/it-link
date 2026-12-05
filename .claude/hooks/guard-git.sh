@@ -24,7 +24,8 @@ if [ "$branch" = "main" ]; then
 fi
 
 # 別ブランチからでも main を宛先にした push（origin main / HEAD:main など）
-if printf '%s' "$input" | grep -Eq 'git push[^"]*[ :]main([ "\\]|$)'; then
+#（&& ; | で連結された別コマンドの main は対象外にする）
+if printf '%s' "$input" | grep -Eq 'git push[^"&;|]*[ :]main([ "\\&;|]|$)'; then
   deny "main を対象にした git push は禁止です。"
 fi
 
