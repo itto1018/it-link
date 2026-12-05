@@ -18,9 +18,13 @@
   .avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
   h1{font-size:24px;margin:0}
   .links{display:flex;flex-direction:column;gap:12px}
-  a.card{display:block;text-decoration:none;color:#fff;padding:16px 18px;border-radius:14px;font-weight:700}
+  a.card{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;padding:16px 18px;border-radius:14px;font-weight:700}
   a.card small{display:block;font-weight:400;opacity:.85;font-size:12px;margin-top:2px}
-  a.card .arrow{float:right;opacity:.8}
+  a.card .label{flex:1}
+  a.card .arrow{opacity:.8}
+  /* リンクアイコン: assets/icons/<名前>.png を置くと自動で表示されます。
+     画像がない場合はそのまま（アイコンなしで）表示されます。 */
+  a.card .icon{width:36px;height:36px;border-radius:8px;object-fit:cover;flex:none;background:rgba(255,255,255,.18)}
   .github{background:#171515}
   .youtrust{background:linear-gradient(135deg,#ff7a59,#ff3d68)}
   .hakoreki{background:linear-gradient(135deg,#7c3aed,#db2777)}
@@ -33,17 +37,17 @@
 <main>
   <div class="profile">
     <div class="avatar">
-      <img src="assets/profile.webp" alt="profile-image" onerror="this.remove()">
+      <img src="assets/profile.webp" alt="It" onerror="this.remove()">
       <span>It</span>
     </div>
     <h1>It</h1>
   </div>
   <nav class="links">
-    <a class="card github" href="https://github.com/itto1018">GitHub <span class="arrow">→</span><small>github.com/itto1018</small></a>
-    <a class="card youtrust" href="https://youtrust.jp/users/itto1018">YOUTRUST <span class="arrow">→</span><small>youtrust.jp/users/itto1018</small></a>
-    <a class="card hakoreki" href="https://www.hakoreki.jp/">ハコれき <span class="arrow">→</span><small>hakoreki.jp</small></a>
-    <a class="card zenn" href="https://zenn.dev/itto1018">Zenn <span class="arrow">→</span><small>zenn.dev/itto1018</small></a>
-    <a class="card slides" href="slides/">Slides <span class="arrow">→</span><small>発表スライドとカンペメモ</small></a>
+    <a class="card github" href="https://github.com/itto1018"><img class="icon" src="assets/icons/github.png" alt="" onerror="this.remove()"><span class="label">GitHub<small>github.com/itto1018</small></span><span class="arrow">→</span></a>
+    <a class="card youtrust" href="https://youtrust.jp/users/itto1018"><img class="icon" src="assets/icons/youtrust.png" alt="" onerror="this.remove()"><span class="label">YOUTRUST<small>youtrust.jp/users/itto1018</small></span><span class="arrow">→</span></a>
+    <a class="card hakoreki" href="https://www.hakoreki.jp/"><img class="icon" src="assets/icons/hakoreki.png" alt="" onerror="this.remove()"><span class="label">ハコれき<small>hakoreki.jp</small></span><span class="arrow">→</span></a>
+    <a class="card zenn" href="https://zenn.dev/itto1018"><img class="icon" src="assets/icons/zenn.png" alt="" onerror="this.remove()"><span class="label">Zenn<small>zenn.dev/itto1018</small></span><span class="arrow">→</span></a>
+    <a class="card slides" href="slides/"><img class="icon" src="assets/icons/slides.png" alt="" onerror="this.remove()"><span class="label">Slides<small>発表スライドとカンペメモ</small></span><span class="arrow">→</span></a>
   </nav>
   <footer>© it-company</footer>
 </main>
