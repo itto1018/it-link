@@ -1,0 +1,12 @@
+/* PDF スライドビューア（共通） */
+.pdf-viewer{background:#000;border-radius:12px;overflow:hidden}
+.pv-stage{aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;cursor:pointer;user-select:none}
+.pv-stage canvas{display:block}
+.pv-bar{display:flex;align-items:center;gap:8px;padding:8px 12px;background:#1a1a1a;color:#eee;font-size:14px}
+.pv-bar button{background:none;border:0;color:inherit;font-size:22px;line-height:1;padding:4px 10px;cursor:pointer;border-radius:6px}
+.pv-bar button:hover{background:rgba(255,255,255,.12)}
+.pv-count{min-width:64px;text-align:center;font-variant-numeric:tabular-nums}
+.pv-full{margin-left:auto}
+.pv-dl{color:inherit;font-size:13px;opacity:.8}
+.pdf-viewer:fullscreen{display:flex;flex-direction:column;border-radius:0}
+.pdf-viewer:fullscreen .pv-stage{flex:1;aspect-ratio:auto;min-height:0}
