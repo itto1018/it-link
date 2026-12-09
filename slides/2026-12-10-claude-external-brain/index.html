@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Muse × GitHub で作る外部脳 — It</title>
+<link rel="stylesheet" href="../viewer.css">
 <style>
   body{margin:0;font-family:system-ui,-apple-system,"Hiragino Sans",sans-serif;background:#fafafa;color:#111;line-height:1.8}
   @media (prefers-color-scheme: dark){body{background:#111;color:#fafafa}}
@@ -22,7 +23,8 @@
   <h1>Muse × GitHub で作る外部脳</h1>
   <p>2026-12-10 LT</p>
 
-  <!-- スライド本体はここに埋め込む／画像で並べる -->
+  <!-- スライド本体: 同じフォルダの slide.pdf を表示 -->
+  <div class="pdf-viewer" data-src="slide.pdf"></div>
 
   <section class="memo">
     <h2>発表メモ／カンペ</h2>
@@ -33,5 +35,7 @@
     </div>
   </section>
 </main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="../viewer.js"></script>
 </body>
 </html>
