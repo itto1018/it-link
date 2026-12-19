@@ -1,0 +1,12 @@
+#!/bin/sh
+# main への直接 push を拒否する軽量フック。ルールの正本は AGENTS.md。
+# stdin: <local ref> <local sha> <remote ref> <remote sha>
+while read -r _ _ remote_ref _; do
+  case "$remote_ref" in
+    refs/heads/main|refs/heads/production)
+      echo "pre-push: main / production への直接 push は禁止です。feature/<内容> ブランチから PR を作成してください。" >&2
+      exit 1
+      ;;
+  esac
+done
+exit 0
